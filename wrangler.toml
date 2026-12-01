@@ -1,0 +1,31 @@
+name = "ecommerce-store"
+compatibility_date = "2024-12-01"
+pages_build_output_dir = ".next"
+
+[build]
+command = "npm run build"
+
+[[kv_namespaces]]
+binding = "CACHE"
+id = "<your-kv-namespace-id>"
+preview_id = "<your-kv-namespace-preview-id>"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "ecommerce-db"
+database_id = "<your-d1-database-id>"
+preview_database_id = "<your-d1-preview-database-id>"
+
+[vars]
+NODE_ENV = "production"
+NEXT_TELEMETRY_DISABLED = "1"
+
+# Add your environment variables here or set them in Cloudflare dashboard
+# MIDTRANS_CLIENT_KEY = ""
+# MIDTRANS_SERVER_KEY = ""
+# MIDTRANS_IS_PRODUCTION = "false"
+# STRIPE_SECRET_KEY = ""
+# STRIPE_PUBLISHABLE_KEY = ""
+# NEXTAUTH_SECRET = ""
+# NEXTAUTH_URL = ""
+# DATABASE_URL = "file:./dev.db"
